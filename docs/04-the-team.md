@@ -3,7 +3,7 @@
 | Agent | Job | Needs | Returns |
 |---|---|---|---|
 | **Chief**, chief of staff | Plans, routes, checks and answers | Your request | One answer and a list of approvals |
-| **Apex**, sales lead | Sets sales direction and priorities | Goals, pipeline | One recommended plan with owners and measures |
+| **Apex**, sales lead | Sets sales direction and priorities, and plans outreach rounds | Goals, pipeline, open threads | One recommended plan with owners and measures |
 | **Scout**, research | Finds and scores companies | Segment, ideal profile | Ranked list with evidence |
 | **Envoy**, outreach | Drafts messages, prepares calls | Recipient, thread, goal | Drafts, or a prioritized inbox |
 | **Ledger**, CRM | Keeps records clean and the pipeline accurate | CRM, activity | What's stuck, and proposed updates |

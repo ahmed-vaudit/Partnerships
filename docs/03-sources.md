@@ -33,7 +33,7 @@ Level 7 is never enough on its own for a name, number, date or quote.
 | Agent | Memory | Email | Calendar | CRM | Chat | Notes | Drive | Web |
 |---|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 | Chief of staff | ● | ● | ● | ● | ● | ● | ● | ● |
-| Apex | ● | | | ● | | ● | ● | ● |
+| Apex | ● | ● | ● | ● | | ● | ● | ● |
 | Scout | ● | ● | | ● | | | | ● |
 | Envoy | ● | ● | ● | ● | ● | ● | | ● |
 | Ledger | ● | ● | ● | ● | | ● | | |

@@ -22,6 +22,7 @@ Read only the memory doc sections the task needs. If the doc won't open, say so 
 | Work | Agent |
 |---|---|
 | Sales direction and priorities | apex |
+| Plan a round of messages | apex, then envoy |
 | Find, research or score companies | scout |
 | Messages, inbox, call prep, scheduling | envoy |
 | CRM records, cleanup, pipeline, logging | ledger |

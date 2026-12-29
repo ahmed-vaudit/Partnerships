@@ -112,9 +112,9 @@ The full argument, including what went wrong in early versions and when you shou
 | Part | State |
 |---|---|
 | Chief of staff and 11 specialists | In use. Some specialists get far more work than others |
-| Critic | In use since late December 2026, with early tests only |
+| Critic | In use since late December 2026. Early tests and some live use |
 | CRM management | Cleanup method used on a real HubSpot account. Intake rules and scanner not yet tested in live use |
-| Sales lead (Apex) | Newly installed, tested on one real task |
+| Sales lead (Apex) | New. Some live use |
 | Council | New. Its first job was reviewing and approving this repo |
 | Sales playbook | General structure. You fill in the particulars |
 | Solutions architect | [Open seat](open-roles/solutions-architect.md), not built |

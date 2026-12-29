@@ -60,6 +60,7 @@ Common chains:
 | Job | Path |
 |---|---|
 | One new target | Scout → Envoy → critic → your yes → Ledger |
+| Round of messages | Apex → Envoy → critic → your yes → Ledger |
 | Event | Voyager → Scout → Envoy → critic → your yes → Ledger |
 | Account review | Abacus and Compass → Forge → critic |
 | Leadership update | Abacus and Sentinel → chief of staff → council |

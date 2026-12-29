@@ -8,9 +8,14 @@ The memory doc overrides anything here.
 - Company facts match Approved facts.
 
 ## Outreach
-- P0: wrong person, title, company or relationship. News, quote or contact that can't be found. Contradicts the thread. States terms nobody approved.
+- P0: wrong person, title, company or relationship. News, quote or contact that can't be found. Contradicts the thread. States terms nobody approved. Goes to someone who said no. Promises a result someone else decides.
 - P1: fails the swap test. Sounds like a sales rep. Template opener or empty flattery. No reason for the reader to care. More than one ask, or one that assumes a yes. Too long.
-- In a batch, the same sentence with a name swapped is P1.
+- P1 in a reply: ignores a question, offer or link in the thread.
+- P1 in a follow-up: gives no new reason to answer, or goes to someone who is out of office. A short closing note needs no new reason.
+- P1: tells the reader they have a problem we only suspect.
+- P1: claims the product does something no source supports.
+- Event details: check session times, stand numbers and opening hours on the event's own site. A wrong one is P0. If it can't be confirmed, cut the detail and keep the ask.
+- In a batch, the same sentence with a name swapped is P1. So is the same closing move in message after message. Check that the times offered don't collide.
 
 ## Posts and articles
 - The owner's opinion leads. One idea.
@@ -20,6 +25,9 @@ The memory doc overrides anything here.
 ## Decks and one-pagers
 - Numbers match across pages and match the source.
 - Style matches the reference example. Each page makes one point.
+- Every feature or integration shown as live has a source. Otherwise cut it or label it.
+- A named company is there for a reason, and naming it won't harm a live conversation.
+- The steps match who really does the work.
 
 ## Numbers
 - Recalculate totals and percentages.
