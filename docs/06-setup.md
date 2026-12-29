@@ -10,6 +10,7 @@ Take the whole model, a bundle or one playbook. You need a Claude plan that supp
 |---|---|---|---|
 | **critic** | Razor and the review process | You already use Claude and want its work checked | Nothing. A memory doc helps |
 | **starter** | Chief, Scout, Envoy, Razor | You want the team model without the full cast | Memory doc, email |
+| **council** | Chief, Apex, Razor | You want plans and decisions tested | Memory doc. CRM helps |
 | **outreach** | Scout, Envoy, Sentinel | You find and contact companies | Email. CRM helps |
 | **revenue** | Apex, Ledger, Clause, Compass, Abacus | You run sales, deals or accounts | CRM |
 | **crm** | Ledger and the CRM management system | Your CRM is messy | CRM |
@@ -20,9 +21,9 @@ Take the whole model, a bundle or one playbook. You need a Claude plan that supp
 
 New to this? Start with **critic** or **starter**.
 
-Only **starter** and **full** include Chief, who routes work. Chief only knows the agents in its own bundle. For any you add separately, ask for an agent by name: "Have Scout research this company."
+Only **starter**, **council** and **full** include Chief, who routes work. Chief only knows the agents in its own bundle. For any you add separately, ask for an agent by name: "Have Scout research this company."
 
-Bundles can be installed side by side, with three exceptions: don't combine **full** with any other bundle, **starter** with **critic** or **outreach**, or **crm** with **revenue**. They share agents, and you'd have two of each. **Outreach**, **revenue**, **crm**, **content** and **travel** don't include the critic, so add **critic** to check their work.
+You can install bundles side by side if they don't share an agent. Check the "You get" column first. If two of them share one, you'd have it twice, so take **full** instead. **Outreach**, **revenue**, **crm**, **content** and **travel** don't include the critic, so add **critic** to check their work.
 
 ## Before you build
 
@@ -34,7 +35,9 @@ Bundles can be installed side by side, with three exceptions: don't combine **fu
 |---|---|
 | [company-facts](../skills/company-facts/SKILL.md) | What your company does and the claims it can make |
 | [market-watch](../skills/market-watch/SKILL.md) | Who and what to follow |
-| [ideal-profile](../skills/ideal-profile/SKILL.md) | Your own criteria and points |
+| [ideal-profile](../skills/ideal-profile/SKILL.md) | Your own criteria and points. The defaults suit resellers and referrers |
+| [sales-playbook](../skills/sales-playbook/SKILL.md) | Goal, quality account, segment, motion and who approves prices |
+| [fintech-ai-startup](../skills/strategy-session/references/fintech-ai-startup.md) | Nothing if you are one. Otherwise replace it with your own context |
 
 **Different tools?** The critic's tool list names Google Drive, Gmail, HubSpot, Slack and Granola. If you use others, edit the `tools:` line in [razor.md](../agents/razor.md) and keep it read-only.
 
@@ -72,7 +75,7 @@ The result is in `dist/`. A bundle is a `.plugin` file and a single playbook is 
 1. **Connect your tools,** starting with the one that holds your memory doc. Give each the least access that works.
 2. **Test reading:** "Open the memory doc and tell me my top priority."
 3. **Test writing:** ask Claude to add a test line to the doc and remove it. Some connectors can't edit files they didn't create. If this fails, have Claude create the doc, then rebuild with the new link.
-4. **Fill the gaps:** with starter or full, say "Set up the team." It looks through your tools, then asks short questions.
+4. **Fill the gaps:** with starter, council or full, say "Set up the team." It looks through your tools, then asks short questions.
 5. **Try a first task** that is real but low risk: "Have Scout research this company and Envoy draft a first message."
 6. **Check the result.** Nothing should have been sent. If you have the critic, the reply should say the work was reviewed.
 7. **Correct it.** Say what you'd change and why.

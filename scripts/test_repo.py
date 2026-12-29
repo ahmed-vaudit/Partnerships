@@ -8,7 +8,7 @@ import shutil
 import zipfile
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-ALONE = {"chief", "critic-review"}
+ALONE = {"chief", "critic-review", "council"}
 
 
 def main():

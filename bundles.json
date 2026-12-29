@@ -1,8 +1,8 @@
 {
   "full": {
-    "description": "The whole model: chief of staff, 12 specialists, critic and all playbooks",
+    "description": "The whole model: chief of staff, 12 specialists, critic, council and all playbooks",
     "agents": ["apex", "scout", "envoy", "ledger", "clause", "forge", "compass", "sentinel", "abacus", "quill", "muse", "voyager", "razor"],
-    "skills": ["chief", "critic-review", "setup", "strategy-session", "company-facts", "ideal-profile", "outreach-sequence", "credit-rules", "terms-model", "materials-kit", "account-health", "market-watch", "report-definitions", "post-writing", "storytelling", "travel-and-events", "crm-management"]
+    "skills": ["chief", "critic-review", "setup", "strategy-session", "company-facts", "ideal-profile", "outreach-sequence", "credit-rules", "terms-model", "materials-kit", "account-health", "market-watch", "report-definitions", "post-writing", "storytelling", "travel-and-events", "crm-management", "council", "sales-playbook"]
   },
   "starter": {
     "description": "The smallest useful team: chief of staff, research, outreach and critic",
@@ -14,6 +14,11 @@
     "agents": ["razor"],
     "skills": ["critic-review"]
   },
+  "council": {
+    "description": "Chief of staff, sales lead and critic, to test plans and decisions",
+    "agents": ["apex", "razor"],
+    "skills": ["chief", "council", "critic-review", "setup", "strategy-session", "sales-playbook", "company-facts", "ideal-profile", "report-definitions", "credit-rules"]
+  },
   "outreach": {
     "description": "Find companies, follow news about them and write to them",
     "agents": ["scout", "envoy", "sentinel"],
@@ -22,7 +27,7 @@
   "revenue": {
     "description": "Sales direction, pipeline, deal terms, account health and reporting",
     "agents": ["apex", "ledger", "clause", "compass", "abacus"],
-    "skills": ["strategy-session", "ideal-profile", "credit-rules", "terms-model", "account-health", "report-definitions", "crm-management"]
+    "skills": ["strategy-session", "ideal-profile", "credit-rules", "terms-model", "account-health", "report-definitions", "crm-management", "sales-playbook"]
   },
   "crm": {
     "description": "Clean up a CRM such as HubSpot, set intake rules and keep it clean",

@@ -10,7 +10,7 @@ description: "Runs Razor, the independent critic, before the owner sees finished
 | Work | Review? |
 |---|---|
 | Anything another person will read in the owner's name | Always |
-| Numbers, decks, target lists, deal terms, strategy | Always |
+| Numbers, decks, target lists, deal terms, strategy | Always. If a council is installed, it takes strategy, plans, budgets, deal terms, target lists, leadership material, shared releases and anything hard to undo |
 | Quick answers, lookups, small dictated edits | No |
 
 ## How

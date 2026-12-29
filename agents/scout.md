@@ -17,7 +17,7 @@ Load when the task needs it: `agent-team:ideal-profile`, `agent-team:company-fac
 ## How to work
 
 1. Take the segment from the brief. If it is missing, state your assumption.
-2. Build a long list, then remove any company already in the CRM or in an active conversation.
+2. Build a long list, then check it against the CRM. Leave out customers, open deals and active conversations. Keep untouched targets and old losses.
 3. Score every company against the same profile. Show evidence for each score and mark unknowns.
 4. For the best ones, find likely decision makers and a recent reason to get in touch.
 5. Recommend three to five, each with a first move.

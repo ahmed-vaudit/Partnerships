@@ -16,6 +16,9 @@
 | **Muse**, creative | Talks, scripts and names | Audience, setting, length | Draft with timing |
 | **Voyager**, travel and events | Plans trips, rates events | Dates, preferences | Options with a recommendation |
 | **Razor**, critic | Tries to break the work | Request, draft, sources | Ship, fix or stop |
+| *Open seat: solutions architect* | *Technical design. [Not filled](../open-roles/solutions-architect.md)* | | |
+
+**The council** is Apex, Razor and Chief. Chief has the final say. See [The critic and the council](05-the-critic.md#the-council).
 
 ## Where to start
 
@@ -29,7 +32,7 @@ Begin with **Chief, Scout, Envoy and Razor**. That covers finding people, writin
 
 ## Playbooks
 
-A playbook is a detailed method an agent loads only when a task needs it. All 17 are in [skills](../skills).
+A playbook is a detailed method an agent loads only when a task needs it. All 19 are in [skills](../skills).
 
 | Playbook | Used by | Covers |
 |---|---|---|
@@ -46,7 +49,9 @@ A playbook is a detailed method an agent loads only when a task needs it. All 17
 | [post-writing](../skills/post-writing/SKILL.md) | Quill | Formats, checks and calendar |
 | [storytelling](../skills/storytelling/SKILL.md) | Muse | Talks, panels and naming |
 | [travel-and-events](../skills/travel-and-events/SKILL.md) | Voyager | Booking rules and event scoring |
-| [strategy-session](../skills/strategy-session/SKILL.md) | Chief, Apex | Opposing views, one recommendation |
+| [sales-playbook](../skills/sales-playbook/SKILL.md) | Apex | Goals, pricing, channels, deals, retention, reporting and new offers. **Has blanks to fill in** |
+| [strategy-session](../skills/strategy-session/SKILL.md) | Chief, Apex | Opposing views, one recommendation, set for a fintech AI startup |
+| [council](../skills/council/SKILL.md) | Chief, Apex, Razor | Who reviews big decisions, and who decides |
 | [setup](../skills/setup/SKILL.md) | Chief | Fills the memory doc |
 | [chief](../skills/chief/SKILL.md) | Chief | Routing, briefs and approvals |
 | [critic-review](../skills/critic-review/SKILL.md) | Chief, Razor | When and how work is reviewed |

@@ -1,6 +1,6 @@
 # CRM management
 
-A system for cleaning up a CRM and keeping it clean. We built it on HubSpot, used it on a full company portal, then turned it into something others can reuse.
+A system for cleaning up a CRM and keeping it clean. It was built on HubSpot and written so others can reuse it.
 
 ## Why it exists
 
@@ -26,14 +26,14 @@ flowchart LR
 
 Ledger runs it, and nothing is written to the CRM without your yes.
 
-## What we learned doing it
+## Lessons
 
 - **Definitions come first.** Until everyone agrees what an account is, no count means anything.
 - **Merges can't be undone. Deletions usually can.** Back up everything, then pilot 5 to 10 pairs.
 - **Wrong websites create false twins.** Clear them before matching.
 - **Same name doesn't mean same company.** A person should decide those.
 - **Synced IDs can break.** A merged record may keep only one ID from another system.
-- **The CRM acts on its own.** Linking a deal moved companies to a later stage without being asked.
+- **The CRM acts on its own.** Linking a deal can move a company to a later stage without being asked.
 - **Most mess comes from tools, not people.** Fix intake, or plan to clean again.
 
 ## Use it
@@ -49,4 +49,4 @@ Then say one of these:
 
 ## Status
 
-The cleanup method has been used on a real portal. The intake rules are written but not yet live. The scanner is new, written for this repo and tested on sample data only.
+The cleanup method has been used on a real HubSpot account. The intake rules haven't been tested in live use. The scanner was written for this repo and tested on sample data only.

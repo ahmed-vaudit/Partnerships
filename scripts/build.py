@@ -62,13 +62,15 @@ def without_chief(text):
     return text.replace("on the Chief's team", "on the team")
 
 
-def trim_routing(text, agents):
-    """Drop routing rows for specialists that are not in this build."""
+def trim_routing(text, agents, skills):
+    """Drop table rows for specialists and playbooks that are not in this build."""
     known = {p.stem for p in (ROOT / "agents").glob("*.md")}
     keep = []
     for line in text.splitlines():
-        m = re.fullmatch(r"\| .+ \| ([a-z]+) \|", line)
+        m = re.fullmatch(r"\| .+ \| ([a-z-]+) \|", line)
         if m and m.group(1) in known and m.group(1) not in agents:
+            continue
+        if line.startswith("|") and any(x not in skills | set(agents) for x in re.findall(r"agent-team:([\w-]+)", line)):
             continue
         keep.append(line)
     return "\n".join(keep) + "\n"
@@ -78,10 +80,11 @@ def skill_files(folder):
     return sorted(f for f in folder.rglob("*") if f.suffix in (".md", ".py"))
 
 
-def read_piece(path, a, agents, has_chief, prefix):
+def read_piece(path, a, agents, skills, prefix):
+    has_chief = "chief" in skills
     text = path.read_text(encoding="utf-8")
     if path.parts[-2:] == ("chief", "SKILL.md"):
-        text = trim_routing(text, agents)
+        text = trim_routing(text, agents, set(skills))
     if not has_chief:
         text = without_chief(text)
     return fill(text, a).replace("agent-team:", prefix)
@@ -101,10 +104,10 @@ def build_bundle(name, bundle, a):
     has_chief = "chief" in skills
     files = {}
     for agent in agents:
-        files[f"agents/{agent}.md"] = read_piece(ROOT / "agents" / f"{agent}.md", a, agents, has_chief, prefix)
+        files[f"agents/{agent}.md"] = read_piece(ROOT / "agents" / f"{agent}.md", a, agents, skills, prefix)
     for skill in skills:
         for f in skill_files(ROOT / "skills" / skill):
-            files[str(f.relative_to(ROOT))] = read_piece(f, a, agents, has_chief, prefix)
+            files[str(f.relative_to(ROOT))] = read_piece(f, a, agents, skills, prefix)
 
     note = None
     if has_chief:
@@ -128,8 +131,8 @@ def build_skill(name, a):
     folder = ROOT / "skills" / name
     if not (folder / "SKILL.md").exists():
         raise SystemExit(f"No playbook called '{name}'. Try --list")
-    if name in ("chief", "critic-review"):
-        raise SystemExit(f"'{name}' needs agents to work with. Build the starter or critic bundle instead")
+    if name in ("chief", "critic-review", "council"):
+        raise SystemExit(f"'{name}' needs agents to work with. Build the starter, critic or council bundle instead")
     files = {}
     for f in skill_files(folder):
         text = without_chief(f.read_text(encoding="utf-8"))

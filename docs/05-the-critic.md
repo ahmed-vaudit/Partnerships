@@ -1,4 +1,8 @@
-# The critic
+# The critic and the council
+
+The critic checks most work. The council handles big decisions. Both sit inside the team, and you still approve anything that leaves it.
+
+## The critic
 
 The critic exists because an author is a poor judge of its own work. It gets the request, audience, draft and sources. It does not get the author's reasoning, which would bias the review.
 
@@ -37,7 +41,30 @@ Every finding quotes the exact words and gives a fix.
 - **It can be overruled,** but only with evidence.
 - **Not used for everything.** Quick answers and small edits skip it.
 
-## How we tested it
+## The council
+
+The critic asks "is it true?" That isn't enough for a big decision, because a plan can be accurate and still not worth doing.
+
+```mermaid
+flowchart LR
+    W[Plan or decision] --> A[Apex: is it worth doing?]
+    W --> R[Razor: is it true?]
+    A --> C{Chief: final say}
+    R --> C
+    C -->|approve| O([You])
+    C -->|revise, once| W
+    C -->|hold: something is missing| O
+```
+
+- **Used for** strategy, plans, budgets, deal terms, target lists, leadership material, shared releases and anything hard to undo.
+- **Separate reviews.** Apex and Razor don't see each other's view first.
+- **Nobody reviews their own work.** If Apex wrote the plan, Razor and Chief review it.
+- **Chief decides.** Chief can overrule Apex with a reason, but can overrule Razor only with evidence.
+- **Splits are shown** when they would change your decision.
+
+The full rules are in the [council playbook](../skills/council/SKILL.md).
+
+## How we tested the critic
 
 Before release we gave it items with known errors, plus one clean control.
 

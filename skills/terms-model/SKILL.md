@@ -1,6 +1,6 @@
 ---
 name: terms-model
-description: "Compares deal structures and recommends terms. Use for pricing, commissions, revenue share, discounts and 'what should we offer'. Preparation, not legal advice."
+description: "Compares deal structures for resellers and referrers and recommends terms. Use for commissions, reseller margin, revenue share and embedded deals. For customer pricing, use the sales playbook. Preparation, not legal advice."
 ---
 
 # Terms model

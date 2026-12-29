@@ -10,8 +10,11 @@ Period, currency, source, date pulled, and what each metric includes and leaves 
 
 | Metric | Default definition |
 |---|---|
-| Sourced revenue | Closed deals a source introduced. See `agent-team:credit-rules` |
+| Sourced revenue | Closed deals a source introduced. See `agent-team:credit-rules`, if installed |
 | Influenced revenue | Closed deals a source helped. Reported separately |
+| Contract value | Total signed value over the full term |
+| Recurring revenue | Yearly value of signed, repeating fees. Leave out one-off and results-based fees unless finance agrees |
+| Pipeline | Open deals that are not signed |
 | Deal size | Average and median of closed deals |
 | Sales cycle | Days from created to closed |
 | Active account | Activity or revenue in the last 90 days |

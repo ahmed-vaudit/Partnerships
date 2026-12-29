@@ -5,7 +5,7 @@ description: "Cleans up a CRM and keeps it clean. Use for duplicates, test recor
 
 # CRM management
 
-Written from a full HubSpot cleanup. The method works in other CRMs, but check their merge and restore rules first.
+Written for HubSpot. The method should suit other CRMs, but check their merge and restore rules first.
 
 ## Sort every record the same way
 

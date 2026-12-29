@@ -29,7 +29,7 @@ sequenceDiagram
 1. **Decide how to handle it.** Quick questions are answered directly. Specialist work is handed off. Independent pieces run at the same time.
 2. **Write the brief.** Specialists start with no memory of the conversation, so the brief is everything they know. It has five parts: goal, context, what to do, what not to do, and what to return.
 3. **Do the work.** The specialist uses its own tools and returns a draft with sources, actions that need approval, and open questions.
-4. **Check it.** The critic reviews it. See [The critic](05-the-critic.md).
+4. **Check it.** The critic reviews it. Strategy, plans, budgets, deal terms, target lists, leadership material, shared releases and anything hard to undo go to the full council. See [The critic and the council](05-the-critic.md).
 5. **Answer.** You get one reply, with a numbered list of anything that needs your yes.
 
 ## What feeds into what
@@ -49,6 +49,8 @@ flowchart LR
     Voyager -->|event attendees| Scout
     Apex -->|priorities| Scout
     Apex -->|priorities| Envoy
+    Envoy -.->|call notes| SA[Solutions architect: open seat]
+    SA -.->|solution diagrams| Forge
 ```
 
 Agents don't talk to each other directly. The chief of staff carries each result into the next brief, so one place holds the full picture.
@@ -57,10 +59,11 @@ Common chains:
 
 | Job | Path |
 |---|---|
-| New target | Scout → Envoy → critic → your yes → Ledger |
+| One new target | Scout → Envoy → critic → your yes → Ledger |
 | Event | Voyager → Scout → Envoy → critic → your yes → Ledger |
 | Account review | Abacus and Compass → Forge → critic |
-| Leadership update | Abacus and Sentinel → chief of staff → critic |
+| Leadership update | Abacus and Sentinel → chief of staff → council |
+| Strategy or plan | Apex → critic and chief of staff |
 | Post or article | Sentinel → Quill → critic → you publish |
 
 ## What gets loaded, and when
@@ -83,9 +86,10 @@ A one-off edit is not a rule. A rule is written when you state one, or when you 
 
 ## Scheduled work
 
-The same team can run on a timer: a morning brief, a daily target list, a weekly market digest. Scheduled runs prepare drafts only. See the [prompts](../examples/scheduled-prompts.md).
+The same team can run on a timer, such as a weekly market digest or CRM check. Scheduled runs prepare drafts only. See the [prompts](../examples/scheduled-prompts.md).
 
 ## What comes next
 
+- **Solutions architect.** An [open seat](../open-roles/solutions-architect.md) for technical design. Dotted lines in the diagram above show where it would connect.
 - **Personal clone.** An agent that drafts the way you would, built from the Critic log and not from the assistant's guesses about you. It needs real corrections first, so we suggest a few weeks of daily reviews before building it.
 - **Fewer agents.** Merge or retire specialists that don't get used.

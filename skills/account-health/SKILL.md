@@ -15,6 +15,8 @@ description: "Health scoring, business reviews and recovery plans. Use for 'how 
 | Team is trained and using materials | 10 |
 | Shares information and plans jointly | 10 |
 
+For direct customers, replace "Team is trained and using materials" with "Product in regular use", and "Shares information and plans jointly" with "Acts on results". Read "Current pipeline" as open renewals and expansion.
+
 **75 or more:** healthy. **50 to 74:** watch. **Below 50:** at risk. Show the trend, and mark missing data instead of guessing.
 
 ## Gone quiet, or not logged?

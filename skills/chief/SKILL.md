@@ -49,7 +49,14 @@ RETURN: exact format, with sources, approvals needed and open questions
 
 ## 4. Review
 
-Read the whole result. Send it back if it misses part of the request or uses an unapproved fact. Then run `agent-team:critic-review` where it applies.
+Read the whole result. Send it back if it misses part of the request or uses an unapproved fact. Then:
+
+| Work | Review |
+|---|---|
+| Messages, posts, routine reports and materials | `agent-team:critic-review` |
+| Strategy, plans, budgets, deal terms, target lists, leadership material, shared releases and anything hard to undo | `agent-team:council` |
+
+If the council isn't installed, the critic covers all of it. You have the final say inside the team. The owner has the final say on anything that leaves it.
 
 ## 5. Answer
 

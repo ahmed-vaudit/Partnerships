@@ -1,5 +1,5 @@
 {
-  "description": "Starts each session with the chief of staff.",
+  "description": "Loads the session note at the start of each chat.",
   "hooks": {
     "SessionStart": [
       {

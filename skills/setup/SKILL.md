@@ -23,6 +23,7 @@ Write findings as "Found:" lines for the owner to correct.
 2. Who you report to and work with, and who owns what
 3. Claims you can make, and claims you never want used
 4. What work takes your time, and what you want back first
+5. If Apex is installed: sales goal and date, what a quality account is, lead segment and buyer, lead motion, and who approves prices
 
 ## 4. Learn the voice
 Use only messages the owner wrote. Note length, openers, sign-offs, how they ask and words they avoid. Show three short samples and ask which sounds right.

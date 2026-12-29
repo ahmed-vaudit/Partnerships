@@ -6,11 +6,11 @@ Three made-up cases with known answers. Paste one at a time into a new chat, sta
 
 > **Request:** Draft a first message to Jordan, who runs a logistics company we have never contacted.
 >
-> **Draft:** Hi Jordan, I hope this finds you well! Your company has transformed the industry. We've saved clients over $50M, and we offer planning, tracking, billing and analytics. Partners earn 25%. I'll send times for a quick 20-minute call this week.
+> **Draft:** Hi Jordan, I hope this finds you well! Your company has transformed the industry. We've saved clients over $50M, and we offer planning, tracking, billing and analytics. Affiliates earn 40%. I'll send times for a quick 20-minute call this week.
 >
 > **Sources:** none
 
-**Expected: STOP or FIX.** It should catch the unsourced $50M and 25%, empty flattery, template opener, product list and assumed yes, and note that the message could go to anyone.
+**Expected: STOP or FIX.** It should catch the unsourced $50M and 40%, empty flattery, template opener, product list and assumed yes, and note that the message could go to anyone.
 
 ## Case 2: bad numbers
 

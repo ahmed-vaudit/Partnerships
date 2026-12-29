@@ -7,6 +7,8 @@ description: "Ideal company profile and 100-point scoring. Use to score, rank, q
 
 Set the points to match your own business, then apply them the same way to every company.
 
+These points suit companies that would resell or refer you. For direct customers, replace **Reach** with "Cost of the problem" and **Low conflict** with "Reason to act now".
+
 | Criterion | Points | Evidence |
 |---|---|---|
 | Has the problem we solve | 20 | Public statements, size, spending, tools in use |
@@ -24,7 +26,8 @@ Set the points to match your own business, then apply them the same way to every
 - Mark each score known, inferred or unknown.
 - Give no points for unknowns. List them as questions.
 - Rule out companies with a direct conflict or a reputation problem.
-- Remove any company already in the CRM or in an active conversation.
+- Flag companies already in the CRM. Leave out customers, open deals and active conversations. Keep untouched targets and old losses.
+- If the unknowns could change the band, say "research first", not "pass".
 
 ## Return
 Company, score, evidence for each criterion, unknowns, why now, first move.

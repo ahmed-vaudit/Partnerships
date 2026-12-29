@@ -17,6 +17,7 @@ Copy what works in human teams:
 - **One contact point.** A chief of staff owns the outcome.
 - **Clear jobs.** Each specialist has one area, its own tools and a fixed way to report back.
 - **Independent review.** The person checking the work is not the person who did it.
+- **Shared judgment on big calls.** A council asks two different questions: is it true, and is it worth doing?
 - **Written memory.** Facts and preferences live in one document that you can read and edit.
 - **Your sign-off.** Agents prepare. You decide.
 

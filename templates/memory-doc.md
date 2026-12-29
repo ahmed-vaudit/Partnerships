@@ -26,6 +26,13 @@ Never store passwords, card numbers or ID numbers.
 3.
 - The number that matters:
 
+## Sales
+- Goal and date:
+- What counts as a quality account:
+- Lead segment and buyer:
+- Lead motion:
+- Who approves prices and discounts:
+
 ## People
 - (name | role | what they own)
 
