@@ -1,0 +1,5 @@
+{
+  "name": "agent-team",
+  "version": "0.1.0",
+  "description": "A chief of staff that routes work to specialist agents, has an independent critic check it, and asks before anything leaves your accounts."
+}

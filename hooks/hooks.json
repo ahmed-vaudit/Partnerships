@@ -1,0 +1,17 @@
+{
+  "description": "Starts each session with the chief of staff.",
+  "hooks": {
+    "SessionStart": [
+      {
+        "matcher": "",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "cat \"${CLAUDE_PLUGIN_ROOT}/context/session.md\"",
+            "timeout": 10
+          }
+        ]
+      }
+    ]
+  }
+}
